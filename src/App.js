@@ -14,7 +14,7 @@ import Code from "./pages/Code";
 import Success from "./pages/Success";
 import CheckOut from "./pages/CheckOut";
 
-export const apiRoute = "https://salikeser.onrender.com";
+export const apiRoute = "https://salk-se.onrender.com";
 // export const apiRoute = "http://localhost:8080";
 export const socket = io(apiRoute);
 
